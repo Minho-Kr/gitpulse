@@ -1,0 +1,21 @@
+e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5Alice Kimalice@example.com17727912002026-03-06 19:00:00 +0900
+
+3	1	src/{old => core}/lib.rs
+-	-	assets/logo.png
+d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4Bob Leebob@example.com17727048002026-03-05 05:00:00 -0500
+
+10	2	src/old/lib.rs
+4	0	src/old/lib_test.rs
+c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3Alice Kimalice@example.com17726184002026-03-04 19:00:00 +0900
+
+5	5	src/old/lib.rs
+1	0	src/old/lib_test.rs
+2	0	README.md
+b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2Chen Weichen@example.com17725320002026-03-03 18:00:00 +0800
+
+7	0	docs/guide.md
+a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1Alice Kimalice@example.com17724456002026-03-02 19:00:00 +0900
+
+20	0	src/old/lib.rs
+8	0	src/old/lib_test.rs
+1	0	"name with space.txt"
