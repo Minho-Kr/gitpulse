@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "Git repository insights: contribution heatmap, ownership and bus factor, churn hotspots and change coupling, single-file HTML report"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/gitpulse"
 publish = false
 
